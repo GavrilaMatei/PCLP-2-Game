@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 862e186f83f2b57429b5ec8a6c30769b, type: 3}
+  m_Name: playerstats
+  m_EditorClassIdentifier: 
+  MoveSpeed: 4
+  HP: 100
+  MaxHP: 100
+  IframeDuration: 0.1
+  HPRegen: 2
+  HPRegenTime: 1
+  dead: 0
+  SkillMenuOpen: 1
+  PauseMenuOpen: 0
+  BulletDamage: 2
+  AttackSpeed: 0.5
+  ApS: 2
+  ProjectileSpeed: 6
+  normal: 1
+  Fireball: 0
+  Pierce: 0
+  CritDamage: 50
+  CritChance: 10
+  Experience: 0
+  level: 1
+  ExperienceCap: 100
+  Skillpoints: 0
+  expmod: 0
+  bonuson: 0
+  infinite: 0
+  bonus2on: 0
+  PiercingPower: 0
+  SplashRadius: 0
+  wizard: 0
+  fireballbonus: 0
+  fireballbonus2: 0
+  casts: 0
+  DamageCost: 1
+  Critchancecost: 2
+  CritDmgCost: 2
+  Hpcost: 1
