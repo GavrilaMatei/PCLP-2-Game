@@ -14,6 +14,7 @@ public class Fireball : MonoBehaviour
             playerstats.casts = 1;
         }
     }
+    
     void OnTriggerEnter2D(Collider2D collision)
     {
         RandomNum = Random.Range(100, 0);
@@ -28,21 +29,12 @@ public class Fireball : MonoBehaviour
                 {
                     if (playerstats.SplashRadius > 0)
                     {
-                        if (playerstats.fireballbonus == true && playerstats.casts >= 5 && playerstats.fireballbonus2 == true)
+                        if (playerstats.fireballbonus == true && playerstats.casts >= 5)
                         {
                             Collider2D[] hitColliders = Physics2D.OverlapCircleAll(transform.position, playerstats.SplashRadius + 3);
                             foreach (Collider2D hitCollider in hitColliders)
                             {
-                                    hitCollider.GetComponent<enemyhp>()?.takedmg(playerstats.BulletDamage + playerstats.BulletDamage * playerstats.CritDamage / 100);
-                            }
-                            playerstats.casts = 0;
-                        }
-                        if (playerstats.fireballbonus == true && playerstats.casts >= 5 && playerstats.fireballbonus2 == false)
-                        {
-                            Collider2D[] hitColliders = Physics2D.OverlapCircleAll(transform.position, playerstats.SplashRadius + 3);
-                            foreach (Collider2D hitCollider in hitColliders)
-                            {
-                                if (RandomNum <= playerstats.CritChance)
+                                if (RandomNum <= playerstats.CritChance || playerstats.fireballbonus2 == true)
                                 {
                                     hitCollider.GetComponent<enemyhp>()?.takedmg(playerstats.BulletDamage + playerstats.BulletDamage * playerstats.CritDamage / 100);
                                 }
@@ -77,6 +69,5 @@ public class Fireball : MonoBehaviour
                     break;
                 }
         }
-        
     }
 }
